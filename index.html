@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="СтройРасчёт — демонстрационный сайт ремонтной компании с прозрачным калькулятором предварительной сметы.">
+  <title>СтройРасчёт — ремонт с понятной сметой</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#calculator">К калькулятору</a>
+  <div class="demo-label">Демонстрационный проект — компания вымышлена</div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="СтройРасчёт, на главную"><span>СР</span> СтройРасчёт</a>
+    <nav aria-label="Основная навигация"><a href="#services">Услуги</a><a href="#works">Работы</a><a href="#calculator">Калькулятор</a></nav>
+    <a class="text-link" href="https://t.me/brtvd_07">Написать в Telegram</a>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div><p class="eyebrow">Ремонт квартир и помещений</p><h1>Сначала считаем.<br><em>Потом строим.</em></h1><p class="lead">Выберите параметры объекта и получите понятный предварительный расчёт по каждой статье работ.</p><a class="button" href="#calculator">Рассчитать стоимость</a></div>
+      <div class="blueprint" role="img" aria-label="Схематичный план помещения, созданный средствами CSS"><span class="room room-a">Кухня</span><span class="room room-b">Гостиная</span><span class="room room-c">Спальня</span><b>64 м²</b></div>
+    </section>
+    <section id="services" class="section"><p class="eyebrow">Что делаем</p><h2>От косметики до ремонта под ключ</h2><div class="service-grid">
+      <article><b>01</b><h3>Косметический</h3><p>Обновление отделки без сложной перепланировки.</p></article>
+      <article><b>02</b><h3>Капитальный</h3><p>Демонтаж, инженерные сети, черновые и чистовые работы.</p></article>
+      <article><b>03</b><h3>По дизайн-проекту</h3><p>Реализация продуманной концепции с контролем деталей.</p></article>
+    </div></section>
+    <section id="works" class="section works"><div><p class="eyebrow">Примеры подхода</p><h2>Визуализации без чужих фотографий</h2><p>Все изображения в этом демонстрационном кейсе — локальные абстрактные CSS-композиции. Они показывают стиль подачи, а не вымышленные выполненные объекты.</p></div><div class="work-grid">
+      <figure><div class="visual visual-one" role="img" aria-label="Абстрактная визуализация светлой кухни"></div><figcaption>Светлая кухня · концепт</figcaption></figure>
+      <figure><div class="visual visual-two" role="img" aria-label="Абстрактная визуализация гостиной в тёплых тонах"></div><figcaption>Тёплая гостиная · концепт</figcaption></figure>
+    </div></section>
+    <section id="calculator" class="calculator section" data-calculator>
+      <div class="calculator-intro"><p class="eyebrow">Калькулятор</p><h2>Соберите предварительную смету</h2><p>Четыре коротких шага. Цены и формула открыты в репозитории проекта.</p>
+        <ol class="steps" aria-label="Этапы расчёта"><li data-step="1" aria-current="step">01 <span>Объект</span></li><li data-step="2" aria-current="false">02 <span>Параметры</span></li><li data-step="3" aria-current="false">03 <span>Работы</span></li><li data-step="4" aria-current="false">04 <span>Смета</span></li></ol>
+      </div>
+      <div class="calculator-card">
+        <div data-step-panel="1" tabindex="-1"><p class="step-label">Шаг 1 из 4</p><h3>Какой объект ремонтируем?</h3><div class="choices">
+          <label class="choice"><input type="radio" name="property-type" value="flat"><span>Квартира</span></label><label class="choice"><input type="radio" name="property-type" value="house"><span>Частный дом</span></label><label class="choice"><input type="radio" name="property-type" value="office"><span>Коммерческое помещение</span></label>
+        </div></div>
+        <div data-step-panel="2" tabindex="-1" hidden><p class="step-label">Шаг 2 из 4</p><h3>Площадь и состояние</h3><label class="field">Площадь, м² <input id="area" type="number" min="1" max="500" step="1" inputmode="numeric" placeholder="Например, 40"></label><fieldset><legend>Текущее состояние</legend><div class="choices compact"><label class="choice"><input type="radio" name="condition" value="new"><span>Без отделки</span></label><label class="choice"><input type="radio" name="condition" value="normal"><span>Обычное</span></label><label class="choice"><input type="radio" name="condition" value="old"><span>Нужен демонтаж</span></label></div></fieldset></div>
+        <div data-step-panel="3" tabindex="-1" hidden><p class="step-label">Шаг 3 из 4</p><h3>Выберите состав работ</h3><fieldset><legend>Основной вариант</legend><div class="choices compact"><label class="choice"><input type="radio" name="renovation-type" value="cosmetic"><span>Косметический</span></label><label class="choice"><input type="radio" name="renovation-type" value="capital"><span>Капитальный</span></label><label class="choice"><input type="radio" name="renovation-type" value="designer"><span>По дизайн-проекту</span></label></div></fieldset><fieldset><legend>Дополнительно</legend><div class="extras"><label><input type="checkbox" name="extras" value="electric"> Замена электрики</label><label><input type="checkbox" name="extras" value="plumbing"> Замена сантехники</label><label><input type="checkbox" name="extras" value="doors"> Межкомнатные двери</label><label><input type="checkbox" name="extras" value="design"> Планировочное решение</label></div></fieldset></div>
+        <div data-step-panel="4" tabindex="-1" hidden><p class="step-label">Шаг 4 из 4</p><h3>Предварительная смета</h3><ul id="estimate-lines" class="estimate-lines"></ul><div class="total"><span>Итого</span><strong id="estimate-total">—</strong></div><p class="disclaimer">Предварительный расчёт; точная смета составляется после осмотра</p><a id="telegram-estimate" class="button full" aria-disabled="true">Обсудить расчёт в Telegram</a><p class="small">Откроется Telegram с заполненным черновиком. Сайт ничего не отправляет сам.</p></div>
+        <div class="error" aria-live="polite"><p id="calculator-error">Загружаем тарифы…</p><button id="retry-rates" class="retry" type="button" hidden>Повторить загрузку тарифов</button></div><div class="controls"><button id="back-button" class="button secondary" type="button" hidden>Назад</button><button id="next-button" class="button" type="button" disabled aria-disabled="true">Продолжить</button></div>
+      </div>
+    </section>
+  </main>
+  <footer><div><a class="brand" href="#top"><span>СР</span> СтройРасчёт</a><p>Демонстрационный сайт для портфолио Даниила Бритова.</p></div><a href="https://t.me/brtvd_07">@brtvd_07</a></footer>
+  <script src="assets/js/main.js"></script><script src="assets/js/calculator.js"></script>
+</body>
+</html>

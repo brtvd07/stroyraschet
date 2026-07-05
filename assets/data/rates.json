@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "property_types": [
+    {"id": "flat", "label": "Квартира"},
+    {"id": "house", "label": "Частный дом"},
+    {"id": "office", "label": "Коммерческое помещение"}
+  ],
+  "conditions": [
+    {"id": "new", "label": "Новостройка без отделки", "multiplier_percent": 90},
+    {"id": "normal", "label": "Обычное состояние", "multiplier_percent": 100},
+    {"id": "old", "label": "Требуется демонтаж", "multiplier_percent": 120}
+  ],
+  "renovation_types": [
+    {"id": "cosmetic", "label": "Косметический ремонт", "base_rate_rub": 9000},
+    {"id": "capital", "label": "Капитальный ремонт", "base_rate_rub": 16000},
+    {"id": "designer", "label": "Ремонт по дизайн-проекту", "base_rate_rub": 24000}
+  ],
+  "extras": [
+    {"id": "electric", "label": "Замена электрики", "price_rub": 35000},
+    {"id": "plumbing", "label": "Замена сантехники", "price_rub": 42000},
+    {"id": "doors", "label": "Установка межкомнатных дверей", "price_rub": 28000},
+    {"id": "design", "label": "Планировочное решение", "price_rub": 25000}
+  ]
+}
